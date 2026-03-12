@@ -1,0 +1,301 @@
+%-------------------------
+% Resume in Latex
+% Author : Mark Mikus
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{ragged2e}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+\setlist[itemize]{itemsep=1pt}
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+\newcommand{\resumeEducation}[4]{
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeLanguage}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+%-------------------------------------------
+
+\begin{document}
+
+%----------HEADER----------
+
+\begin{center}
+{\Huge \textbf{\scshape Mark Mikus}}
+
+\vspace{4pt}
+
+{\small
+\faPhone\ +36 30 316 9677 \quad
+\faEnvelope\ \href{mailto:kyussfia@gmail.com}{kyussfia@gmail.com} \quad
+\faLinkedin\ \href{https://linkedin.com/in/mark-mikus-1a9232113}{linkedin.com/in/kyussfia} \quad
+\faGithub\ \href{https://github.com/kyussfia}{github.com/kyussfia}
+}
+\end{center}
+
+\vspace{-15pt}
+
+%-----------SUMMARY-----------
+
+\section{Summary}
+
+Principal-level Backend Engineer with over 10 years of experience designing and evolving scalable, high-performance systems in Java. Specialized in reactive architectures, distributed backend communication, and high-throughput data processing pipelines. Proven track record in leading architectural decisions, modernizing legacy code bases, and implementing automation that improves engineering productivity and system reliability. Passionate about clean abstractions, maintainable design, and long-term operational stability.
+
+%-----------TECHNICAL EXPERTISE-----------
+
+\section{Technical Expertise}
+
+\begin{center}
+\justifying
+\textbf{Reactive Systems~-- ~Distributed Backend~-- ~High-Throughput Data Processing~-- ~CI/CD Automation~-- ~Event-Driven Architecture~-- ~Technical Leadership~-- ~System Design~-- ~Abstractions}
+\end{center}
+
+%-----------CORE SKILLS-----------
+
+\section{Core Skills}
+
+\textbf{Programming Languages:} Java, Bash, SQL, (prior experience: PHP, C\#, C++)
+
+\smallskip
+
+\textbf{Frameworks \& Platforms:} Spring Boot, Spring WebFlux, Reactor, Netty, Hibernate, JPA
+
+\smallskip
+
+\textbf{Data Processing \& Integration:} Elasticsearch, relational databases, streaming data pipelines with generalized import/export capabilities (CSV/PDF/XLSX), large-scale data transformation and document generation, event-driven processing, batch and real-time data flows
+
+\smallskip
+
+\textbf{Infrastructure \& Tooling:} GitLab CI/CD, Docker, Maven, Artifactory, Linux, shell scripting, Git, SVN
+
+\smallskip
+
+\textbf{Architecture \& Design:} Reactive systems, distributed backend design, modular monoliths, event-driven pipelines, socket communication, REST APIs, system integration patterns
+
+\smallskip
+
+\textbf{Engineering Practices:} code refactoring, performance optimization, technical ownership, internal tooling development, automated testing, vulnerability management (SNYK), release automation, cross-repository dependency management
+
+\smallskip
+
+\textbf{Collaboration \& Leadership:} mentoring developers, cross-team coordination, architectural decision-making, technical stakeholder communication, backend platform ownership
+
+%-----------PROFESSIONAL EXPERIENCE-----------
+
+\section{Professional Experience}
+
+\resumeSubHeadingListStart
+
+%-----------ARH Informatikai (2018-2026)-----------
+\resumeSubheading
+{Senior Backend Engineer / Backend Lead}{2018 -- 2026}
+{ARH Informatikai Zrt.}{Budapest, Hungary}
+
+\resumeItemListStart
+
+\resumeItem{\textbf{Reactive Platform Architecture:} Designed and led the implementation of a reactive backend platform using Spring WebFlux and Netty, enabling real-time, non-blocking communication with distributed persistence services. This architecture reduced latency and improved scalability for high-concurrency scenarios.}
+
+\resumeItem{\textbf{WebSocket Communication Layer:} Built a reactive WebSocket-based communication layer between backend services and persistence nodes, handling thousands of concurrent connections with minimal resource footprint.}
+
+\resumeItem{\textbf{Scalable Data Processing:} Designed and implemented streaming data pipelines for importing and exporting datasets of arbitrary size. Replaced a blocking CSV import that failed at 200k records with a non-blocking, buffered solution capable of processing millions of records without system degradation. Generalized the solution to support CSV, PDF, and XLSX formats with configurable batch sizes.}
+
+\resumeItem{\textbf{Reactive Query Abstraction (GDS Selector):} Led the development of a fully reactive data access layer that abstracts query execution over distributed persistence. Features include automatic request/response handling, pre-persistent caching, and flexible paged result windowing. This selector is integrated into the generalized file exporter and other backend services, ensuring efficient and non-blocking data retrieval.}
+
+\resumeItem{\textbf{Codebase Modernization:} Refactored legacy subsystems, introducing a modular architecture that reduced overall codebase size by approximately 30\% while preserving functionality. This improved maintainability and accelerated feature development.}
+
+\resumeItem{\textbf{CI/CD Automation:} Developed and maintained comprehensive GitLab CI/CD pipelines covering build, test, security scanning (SNYK), artifact publishing to Artifactory, Docker image generation, and automated releases with changelog generation. This reduced manual effort and ensured consistent, traceable releases.}
+
+\resumeItem{\textbf{Unified Authentication:} Designed and implemented a centralized authentication framework supporting web sessions, Basic authentication, and LDAP integration. This unified security layer simplified integration across backend services and improved access control consistency.}
+
+\resumeItem{\textbf{Monitoring Integration Toolkit:} Created portable tools to convert Pandora FMS XML reports into unified JSON status APIs, and built a configurable monitoring hub (SHT) that aggregated service health endpoints and sent automated notifications (email/SMS). These tools became firm-wide assets for operational visibility.}
+
+\resumeItem{\textbf{Distributed Camera Data System:} Contributed in backend architecture decisions for a distributed system processing data from hundreds of cameras across multiple sites, ensuring reliable data ingestion, real-time event handling, and scalable storage.}
+
+\resumeItem{\textbf{Internal Developer Tooling:} Developed a reusable application library that standardized CLI tool creation (help, single run, scheduled modes) and a report-bundle generator configurable via YAML. These tools improved developer productivity and enabled rapid prototyping of data collection and transformation tasks.}
+
+\resumeItem{\textbf{Cross-Repository Automation:} Implemented an auto-cross release mechanism using GitLab webhooks: when any dependent repository released a new version, the installer repository was automatically updated and released, ensuring users always had a combined package.}
+
+\resumeItemListEnd
+
+%-----------Earlier Roles (2013-2018)-----------
+\resumeSubheading
+{Software Developer (Various Roles)}{2013 -- 2018}
+{SLAmerix Kft. / Shoppingall.hu / LMS E-tan / Nokia}{Hungary}
+
+\resumeItemListStart
+
+\resumeItem{\textbf{Backend Developer at SLAmerix Kft. (2016--2018):} Built a complex traffic measurement and worker control application for governmental usage (at NúSZ) to manage highway monitoring and maintenance. Developed various data adapters and financial workflow software for internal usage.}
+
+\resumeItem{\textbf{Developer at Shoppingall.hu Kft. (2015--2016):} Full-stack developer, maintainer and technical contributor for a high-traffic web shop operated in 4 countries.}
+
+\resumeItem{\textbf{Web Developer at LMS E-tan/Echobase Kft. (2014--2015):} Developed 3 different MPAs and web services using PHP Symfony framework and WordPress. Full-stack development of client orders.}
+
+\resumeItem{\textbf{Developer at Nokia Solutions and Networks (2013--2014):} Contributed to an internal e-learning system (Training Manager) and a statistical dashboard app for monitoring CI processes (full stack).}
+
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------RECENT HIGHLIGHTS-----------
+
+\section{Recent Highlights}
+
+\resumeSubHeadingListStart
+
+%-----------Reactive Data Import-----------
+\resumeSubheading
+{Reactive Data Import/Export Pipeline}{Backend Platform}
+{High-throughput, non-blocking ingestion}{}
+\resumeItemListStart
+\resumeItem{Redesigned a legacy blocking CSV import that failed above 200k records into a streaming, buffered pipeline capable of handling millions of records without memory exhaustion or thread blocking.}
+\resumeItem{Generalized the solution to support CSV, PDF, and XLSX exports with configurable batch sizes, enabling reliable large-scale data operations across the platform.}
+\resumeItem{Integrated Reactive Selector for efficient, paged data or flow based retrieval during export operations and querying.}
+\resumeItem{Implemented multi-level buffering and batching strategies ensuring system stability regardless of input size.}
+\resumeItemListEnd
+
+%-----------Monitoring Toolkit-----------
+\resumeSubheading
+{Monitoring Integration Toolkit}{Internal Tooling}
+{Unified operational visibility}{}
+\resumeItemListStart
+\resumeItem{Built STU (Status Monitor Utility), a Spring-based application with a lightweight JS GUI that polls configurable status API endpoints, aggregates health data, and sends email/SMS alerts}
+\resumeItem{Created SHT (Status Handler Tool), a Pandora FMS XML to JSON converter that exposes unified status APIs, enabling seamless integration with external monitoring systems.}
+\resumeItem{Developed portable tools that became firm-wide standards for operational monitoring across multiple deployments.}
+\resumeItemListEnd
+
+%-----------CI/CD Automation-----------
+\resumeSubheading
+{Backend CI/CD Automation}{Engineering Infrastructure}
+{Fully automated release pipeline}{}
+\resumeItemListStart
+\resumeItem{Designed GitLab CI/CD pipelines with stages: clean, build, test, security scan, deploy to Artifactory, auto-tagging, changelog generation, and Docker image publication.}
+\resumeItem{Introduced automated dependency vulnerability checking (SNYK) during builds, ensuring up-to-date and secure dependencies.}
+\resumeItem{Implemented a cleanup stage that removed old binaries from Artifactory via API, optimizing storage usage.}
+\resumeItem{Created auto-tagging and release note generation based on commit messages, improving traceability.}
+\resumeItemListEnd
+
+\newpage
+
+%-----------Authentication Framework-----------
+\resumeSubheading
+{Authentication Framework}{Backend Platform}
+{Unified security layer}{}
+\resumeItemListStart
+\resumeItem{Developed a centralized authentication framework supporting web sessions, Basic authentication, and LDAP, providing a consistent security model across all backend services and WebSocket endpoints.}
+\resumeItem{Streamlined integration of new services by reusing the framework, reducing development time and ensuring uniform access control.}
+\resumeItemListEnd
+
+%-----------Report Bundle Generator-----------
+\resumeSubheading
+{Report Bundle Generator}{Internal Tooling}
+{Configurable data collection and transformation framework}{}
+\resumeItemListStart
+\resumeItem{Created a YAML-configurable framework for defining data sources with three-phase processing: collection, transformation, and delivery.}
+\resumeItem{Supported multiple collection methods (file, URL) and delivery targets (file, console, webhook) with string-based transformation rules.}
+\resumeItem{Enabled rapid deployment of data collection tasks without custom coding.}
+\resumeItemListEnd
+
+%-----------GDS Selector-----------
+\resumeSubheading
+{Reactive Query Abstraction (Reactive Selector)}{Backend Platform}
+{Efficient, non-blocking data access layer}{}
+\resumeItemListStart
+\resumeItem{Developed a fully reactive data access component that abstracts query execution over distributed persistence, featuring automatic request/response handling, pre-persistent caching, and flexible paged result windowing.}
+\resumeItem{Integrated into file exporters and real-time data services, ensuring non-blocking data retrieval and reducing latency.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+
+\section{Education}
+
+\resumeSubHeadingListStart
+
+\resumeEducation
+{Eötvös Loránd University}{Budapest, Hungary}
+{Computer Science – BSc Studies}{2012 -- 2018}
+
+\resumeEducation
+{Eötvös Loránd University}{Budapest, Hungary}
+{Mathematics – BSc Studies (initial program)}{2011 -- 2012}
+
+\resumeSubHeadingListEnd
+
+%-----------LANGUAGES-----------
+
+\section{Languages}
+
+\resumeSubHeadingListStart
+\resumeLanguage{Hungarian}{Native}
+\resumeLanguage{English}{B2}
+\resumeSubHeadingListEnd
+
+\vspace{5pt}
+{\footnotesize \textit{Note: Daily exposure to written and spoken English through technical documentation, online presence, and workflow. Speaking practice is currently limited, so I actively work to improve my active English skills in my free time.}}
+
+%-------------------------------------------
+
+\end{document}
